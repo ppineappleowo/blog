@@ -8,6 +8,7 @@ import (
 	"net/http"
 )
 
+// sdasd
 func main() {
 	// 获取初始化的数据库
 	db := common.InitDB()
